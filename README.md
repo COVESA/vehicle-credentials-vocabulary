@@ -3,6 +3,14 @@
 This specification describes a data model for use when securing vehicle credentials using
 [Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/).
 
+The California DMV originated this vocabulary and contributed it to COVESA.
+The CA DMV has implemented some of these credentials. See the
+[CA DMV Wallet](https://www.dmv.ca.gov/portal/ca-dmv-wallet/) page and CA DMV
+press releases for what the CA DMV has actually released. The
+specification is maintained in COVESA and may evolve independently of any
+CA DMV implementation. It is no indication of intent, commitment or
+endorsement on the part of the CA DMV, or of any other motor vehicle agency.
+
 The `vocabulary.yml` document in this repo is intended to be used with the
 [yml2vocab](https://github.com/w3c/yml2vocab?tab=readme-ov-file) tool from
 the W3C.
